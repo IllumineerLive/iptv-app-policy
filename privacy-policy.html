@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - IPTV App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        h3 {
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .last-updated {
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        .contact-info {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Politique de Confidentialité</h1>
+        <p class="last-updated">Dernière mise à jour : <span id="last-updated">2024-12-19</span></p>
+        
+        <div class="highlight">
+            <strong>Note importante :</strong> Cette application fonctionne exclusivement en local sur votre appareil Android TV. Aucune donnée n'est collectée ou transmise à des serveurs tiers sans votre configuration explicite.
+        </div>
+        
+        <h2>1. Introduction</h2>
+        <p>
+            IPTV App ("nous", "notre", "l'application") est une application Android TV développée pour permettre la lecture de flux vidéo RTSP et la gestion à distance via WebSocket. Cette politique de confidentialité explique comment nous traitons vos données lorsque vous utilisez notre application.
+        </p>
+        
+        <h2>2. Données collectées</h2>
+        <p>
+            L'application collecte et stocke les données suivantes <strong>uniquement sur votre appareil</strong> :
+        </p>
+        
+        <h3>2.1. Données de configuration</h3>
+        <ul>
+            <li><strong>URL WebSocket</strong> : Adresse du serveur WebSocket que vous configurez pour le contrôle à distance</li>
+            <li><strong>Adresse IP du serveur</strong> : IP du serveur WebSocket configuré</li>
+            <li><strong>Préférences du portail</strong> : Configuration du portail (couleur, image de fond, boutons)</li>
+            <li><strong>Configuration autoplay</strong> : Paramètres de lecture automatique au démarrage (si activé)</li>
+        </ul>
+        
+        <h3>2.2. Identifiant d'appareil</h3>
+        <ul>
+            <li><strong>UUID de l'appareil</strong> : Un identifiant unique généré localement sur votre appareil (basé sur l'Android ID ou généré aléatoirement)</li>
+            <li>Cet identifiant est utilisé uniquement pour identifier votre appareil lors de la connexion au serveur WebSocket que vous configurez</li>
+            <li>Cet identifiant n'est jamais transmis à des serveurs tiers sans votre configuration explicite</li>
+        </ul>
+        
+        <h3>2.3. Données non collectées</h3>
+        <p>
+            L'application <strong>ne collecte PAS</strong> :
+        </p>
+        <ul>
+            <li>Informations personnelles (nom, email, adresse, etc.)</li>
+            <li>Données de localisation</li>
+            <li>Historique de navigation ou de lecture</li>
+            <li>Données de paiement</li>
+            <li>Données biométriques</li>
+            <li>Contacts ou fichiers de l'appareil</li>
+        </ul>
+        
+        <h2>3. Utilisation des données</h2>
+        <p>
+            Les données collectées sont utilisées <strong>uniquement</strong> pour :
+        </p>
+        <ul>
+            <li>Permettre le fonctionnement de l'application sur votre appareil</li>
+            <li>Mémoriser vos préférences de configuration</li>
+            <li>Établir la connexion WebSocket avec le serveur que vous configurez</li>
+            <li>Identifier votre appareil lors de la connexion au serveur WebSocket</li>
+        </ul>
+        
+        <h2>4. Stockage des données</h2>
+        <p>
+            Toutes les données sont stockées <strong>localement sur votre appareil Android TV</strong> en utilisant Android DataStore. Aucune donnée n'est stockée sur des serveurs externes, sauf si vous configurez explicitement un serveur WebSocket.
+        </p>
+        <p>
+            Les données sont stockées dans le répertoire privé de l'application et ne sont accessibles que par l'application elle-même.
+        </p>
+        
+        <h2>5. Partage des données</h2>
+        <p>
+            <strong>Nous ne partageons aucune donnée avec des tiers.</strong>
+        </p>
+        <p>
+            Les seules données transmises sont celles que vous configurez explicitement :
+        </p>
+        <ul>
+            <li>L'UUID de votre appareil est transmis au serveur WebSocket que vous configurez lors de la connexion</li>
+            <li>Les commandes de contrôle sont envoyées au serveur WebSocket configuré</li>
+            <li>Aucune donnée n'est transmise à des serveurs tiers ou à des services d'analyse</li>
+        </ul>
+        
+        <h2>6. Sécurité des données</h2>
+        <p>
+            Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos données :
+        </p>
+        <ul>
+            <li>Stockage local sécurisé via Android DataStore</li>
+            <li>Données stockées dans le répertoire privé de l'application</li>
+            <li>Pas de transmission de données sensibles sans votre configuration explicite</li>
+        </ul>
+        <p>
+            <strong>Note :</strong> La sécurité de la connexion WebSocket dépend de la configuration de votre serveur. Nous recommandons d'utiliser un serveur WebSocket sécurisé (WSS) en production.
+        </p>
+        
+        <h2>7. Vos droits</h2>
+        <p>
+            Vous avez le droit de :
+        </p>
+        <ul>
+            <li><strong>Accéder à vos données</strong> : Toutes vos données sont stockées localement et accessibles via les paramètres de l'application</li>
+            <li><strong>Supprimer vos données</strong> : Vous pouvez supprimer toutes les données en désinstallant l'application ou en réinitialisant les paramètres</li>
+            <li><strong>Modifier vos données</strong> : Vous pouvez modifier toutes vos préférences à tout moment dans les paramètres de l'application</li>
+        </ul>
+        
+        <h2>8. Données des enfants</h2>
+        <p>
+            Notre application n'est pas destinée aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de données personnelles d'enfants. Si vous êtes parent ou tuteur et que vous pensez que votre enfant nous a fourni des données personnelles, veuillez nous contacter.
+        </p>
+        
+        <h2>9. Modifications de cette politique</h2>
+        <p>
+            Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Nous vous informerons de tout changement en publiant la nouvelle politique de confidentialité sur cette page et en mettant à jour la date de "Dernière mise à jour".
+        </p>
+        <p>
+            Nous vous encourageons à consulter régulièrement cette politique de confidentialité pour rester informé de la façon dont nous protégeons vos informations.
+        </p>
+        
+        <h2>10. Permissions de l'application</h2>
+        <p>
+            L'application demande les permissions suivantes :
+        </p>
+        <ul>
+            <li><strong>INTERNET</strong> : Nécessaire pour établir des connexions WebSocket et lire des flux vidéo RTSP</li>
+            <li><strong>RECEIVE_BOOT_COMPLETED</strong> : Permet à l'application de démarrer automatiquement au démarrage de l'appareil</li>
+            <li><strong>FOREGROUND_SERVICE</strong> : Nécessaire pour la lecture vidéo en arrière-plan</li>
+            <li><strong>FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong> : Type spécifique de service pour la lecture média</li>
+        </ul>
+        <p>
+            Toutes ces permissions sont nécessaires au fonctionnement de l'application et ne sont utilisées que pour les fonctionnalités décrites.
+        </p>
+        
+        <h2>11. Conformité</h2>
+        <p>
+            Cette application est conforme aux exigences du Google Play Store et respecte les directives de confidentialité d'Android. Nous nous engageons à protéger votre vie privée et à être transparents sur l'utilisation de vos données.
+        </p>
+        
+        <div class="contact-info">
+            <h2>12. Contact</h2>
+            <p>
+                Si vous avez des questions concernant cette politique de confidentialité ou nos pratiques de collecte de données, vous pouvez nous contacter via :
+            </p>
+            <ul>
+                <li><strong>GitHub</strong> : <a href="https://github.com/votre-username/IPTVApp_refactored" target="_blank">Repository GitHub</a> (remplacez par votre URL)</li>
+                <li><strong>Issues GitHub</strong> : Pour signaler un problème ou poser une question</li>
+            </ul>
+            <p>
+                <em>Note : Remplacez l'URL GitHub par celle de votre repository avant de publier cette politique.</em>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 IPTV App. Tous droits réservés.</p>
+            <p>Cette politique de confidentialité est effective à partir du <span id="effective-date">2024-12-19</span>.</p>
+        </div>
+    </div>
+    
+    <script>
+        // Mettre à jour automatiquement la date si nécessaire
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date().toISOString().split('T')[0];
+            // Vous pouvez décommenter cette ligne pour mettre à jour automatiquement la date
+            // document.getElementById('last-updated').textContent = today;
+        });
+    </script>
+</body>
+</html>
